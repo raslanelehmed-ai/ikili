@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:system-ui,sans-serif;background:#f1f5f4;color:#10201e;height:100dvh}
+input,button{font:inherit;border-radius:22px;border:1px solid #cbd5d3;padding:10px 14px;background:#fff;color:inherit}
+button{background:#0f766e;color:#fff;border:0;cursor:pointer}
+button:disabled{opacity:.5}
+#login{display:flex;flex-direction:column;gap:12px;max-width:320px;margin:auto;padding:24px;height:100%;justify-content:center}
+h1{text-align:center;color:#0f766e}
+#chat{display:flex;flex-direction:column;height:100%;max-width:640px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#0f766e;color:#fff}
+header button{background:#0b5a54;padding:6px 12px}
+#list{flex:1;overflow-y:auto;list-style:none;padding:12px;display:flex;flex-direction:column;gap:6px}
+li{max-width:80%;align-self:flex-start;background:#fff;border-radius:16px;padding:8px 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+li.me{align-self:flex-end;background:#ccfbf1}
+li img{display:block;max-width:100%;max-height:320px;border-radius:10px}
+li audio{width:240px;max-width:100%}
+li time{display:block;font-size:11px;color:#64748b;text-align:right}
+#composer{display:flex;gap:6px;padding:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+#text{flex:1;min-width:0}
+.icon{width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;flex:none}
+label.icon{background:#fff;border:1px solid #cbd5d3;cursor:pointer}
+#mic.recording{background:#dc2626}
+.error{color:#b91c1c;text-align:center;font-size:14px;padding:0 12px}

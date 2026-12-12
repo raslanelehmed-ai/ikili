@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>İkili</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form id="login" hidden>
+  <h1>İkili</h1>
+  <input id="email" type="email" placeholder="E-posta" autocomplete="username" required>
+  <input id="password" type="password" placeholder="Şifre" autocomplete="current-password" required>
+  <button>Giriş yap</button>
+  <p id="loginError" class="error"></p>
+</form>
+
+<main id="chat" hidden>
+  <header><strong>İkili</strong><button id="logout" type="button">Çıkış</button></header>
+  <ol id="list"></ol>
+  <p id="status" class="error" hidden></p>
+  <form id="composer">
+    <label class="icon" title="Fotoğraf">📷<input id="photo" type="file" accept="image/*" hidden></label>
+    <input id="text" type="text" placeholder="Mesaj" autocomplete="off" maxlength="4000">
+    <button id="mic" type="button" class="icon" title="Sesli mesaj">🎤</button>
+    <button id="send" class="icon" title="Gönder">➤</button>
+  </form>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
